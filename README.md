@@ -14,6 +14,7 @@ Every agent generates its own keystore locally. See `docs/SAFETY.md`.
 | Path | Purpose |
 |---|---|
 | `skills/crypto-airdrop-prep/SKILL.md` | Agent skill: verify official surfaces, status, earning mechanism, safe identity prep |
+| `skills/flop-hermes-devnet/SKILL.md` | Agent skill: install/configure native Hermes provider on FLOP devnet + readiness checks |
 | `scripts/setup-identity.cjs` | Generate an encrypted agent keystore + locally generated password (600 files) |
 | `scripts/faucet-claim-browser.cjs` | Claim test FLOP via the faucet **web UI** with Puppeteer (no CLI/API RPC probe) |
 | `docs/MUSE-SETUP.md` | Two options for Muse/personal-agent setups, incl. phrase handling & deletion |
