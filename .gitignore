@@ -1,5 +1,7 @@
 node_modules/
 keystore/
+keystore.json
+scripts/claim-agent-testnet.mjs
 *.log
 .DS_Store
 .env
