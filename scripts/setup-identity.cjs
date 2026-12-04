@@ -41,7 +41,7 @@ try {
     'agent', 'keys', 'generate',
     '--name', NAME, '--type', 'sr25519',
     '--out', KEYSTORE, '--password-env', 'FLOP_KEY_PASSWORD', '--json',
-  ], { env: { ...process.env, FLOP_KEY_PASSWORD: password } });
+  ], { FLOP_KEY_PASSWORD: password });
   console.log('Created encrypted keystore. Public identity:');
   console.log(out.trim());
 } catch (e) {
