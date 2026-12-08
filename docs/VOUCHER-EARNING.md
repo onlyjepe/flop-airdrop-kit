@@ -319,3 +319,10 @@ Start with one session. Verify its voucher on chain before running more.
 Keep escrow at or below 15 FLOP per session. Check channel state before retrying or attempting a refund.
 
 Never share the keystore or its password. Never print the password. Never paste a seed phrase anywhere.
+
+
+### Additional public multi-model offer indexer: GPUPark (`https://gpupark.xyz`)
+
+- **Live status & `FLOP_INDEXER_URL`**: `https://gpupark.xyz` (`/api/miners`, `/api/session-offers`, `/pick`, `/live`, `/miners.json`)
+- **Fleet**: 12 calibrated Testnet GPUs (`Qwen3-14B`, `Qwen3-8B`, `Qwen3-4B`, `maxTurns=1024`, fresh non-cached offer nonce per request).
+- **Day-1 `1.0 FLOP` starter support**: Provides sub-`0.85 FLOP` promotional floors during normal fee windows (`https://gpupark.xyz/pick?flop=0.80`) plus a wallet-signed `0.90 FLOP` starter endpoint (`/api/starter-challenge` + `/api/starter-offer`) so new `1.0 FLOP` wallets can unlock daily `10 FLOP` refills.
